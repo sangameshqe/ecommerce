@@ -1,0 +1,15 @@
+:root{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{margin:0;background:#f6f8fa;color:#111}
+.app{max-width:1100px;margin:20px auto;padding:12px}
+header{display:flex;align-items:center;justify-content:space-between}
+main{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+.product-list .grid{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+.card{background:#fff;padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.card .thumb{font-size:40px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.cart{background:#fff;padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.cart-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+.qty-row{display:flex;gap:8px;align-items:center}
+.checkout{margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.muted{color:#666;font-size:13px}
+footer{margin-top:24px;text-align:center;color:#666}
